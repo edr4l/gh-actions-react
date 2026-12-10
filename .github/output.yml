@@ -1,6 +1,0 @@
-name: Output information
-om: workflow-dispatch
-jobs:
-  info:
-    runs-on: ubuntu-latest
-    ster
